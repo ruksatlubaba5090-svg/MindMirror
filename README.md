@@ -1,6 +1,3 @@
-# MindMirror
-AI-assisted journaling and self-reflection platform
-
 # Mind Mirror
 
 ### AI-Assisted Journaling and Self-Reflection Platform
